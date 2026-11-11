@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+# Local inputs and generated reports are not release assets.
+/local_data/
+/reports/
+/templates/
+/.review-runtime/
+
+# Internal publication review evidence is never part of the public source selection.
+/internal_review/
+/FILE_INVENTORY.md
+/RELEASE_CANDIDATE_REVIEW.md
+/test-results.txt

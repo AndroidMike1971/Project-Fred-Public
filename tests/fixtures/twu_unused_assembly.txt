@@ -1,0 +1,32 @@
+ASSEMBLY {number}
+Assembly Type: DCVA / RPBA / PVB
+Manufacturer: 
+Model Number: 
+Size: 
+Serial Number: 
+Assembly Location: 
+Assembly Serves: 
+Installed According To Manufacturer Recommendations And Local Codes: YES / NO
+Installed On Non-Potable Or Auxiliary Water Supply: YES / NO
+Test Date: 
+Test Time: 
+First Check Reading: 
+First Check Condition: CLOSED TIGHT / LEAKED
+Second Check Reading: 
+Second Check Condition: CLOSED TIGHT / LEAKED
+Relief Valve Reading: 
+Relief Valve Condition: OPENED / DID NOT OPEN
+Air Inlet Reading: 
+Air Inlet Condition: OPENED / DID NOT OPEN
+Check Valve Reading: 
+Check Valve Condition: CLOSED TIGHT / LEAKED
+Repairs Made And Materials Used: NONE
+After-Repair Date: 
+After-Repair Time: 
+After-Repair First Check: 
+After-Repair Second Check: 
+After-Repair Relief Valve: 
+After-Repair Air Inlet: 
+After-Repair Check Valve: 
+Remarks: 
+Test Result: PASS / FAIL / UATT

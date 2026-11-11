@@ -1,0 +1,27 @@
+==================================================
+LOCATION 1
+==================================================
+
+Customer: Example Site 01
+Address: 101 Example St
+Example City 01, AR 00000
+Type: COMMERCIAL
+Form: (C / CC / G) C
+Date: 08/26/2026
+Time: 0800am
+
+#1
+F/D/I: F
+R/D: D
+Make: WILKINS
+Model: 350ADA
+Size: 6"
+SN: SYN001
+Loc: Riser Room
+Ht: 18"
+FP: IB
+
+CV1: 3.4
+RV:
+CV2: 1.2
+Remarks:
