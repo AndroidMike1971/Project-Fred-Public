@@ -1,5 +1,45 @@
 # Project Fred
 
+## How Project Fred Started
+
+Project Fred didn't begin as a software development project. It started with a little frustration and one simple question.
+
+After nearly 30 years working in fire protection inspection and testing, I was getting pretty tired of spending so much time filling out paperwork by hand. I knew there had to be a better way.
+
+I'd already been using ChatGPT for quite a while, and somewhere along the way, I'd decided it needed a name. One day, I simply said something along the lines of, **"Hey, what should I call you? I think I'm gonna call you Fred."**
+
+And just like that, Fred became Fred.
+
+So one day, frustrated with all the paperwork, I asked:
+
+**"Hey Fred, can you fill out a PDF?"**
+
+And that's where it all started.
+
+At first, there was no plan to build software, run Python on a computer, or develop an automated system on my Dell. It was just me and Fred working things out in our ChatGPT conversations.
+
+We spent weeks, eventually months, experimenting, figuring out what worked, discovering what didn't, correcting mistakes, and gradually developing a repeatable way to turn inspection information into completed reports.
+
+Everything happened right there in ChatGPT. No dedicated computer system, no standalone application, and certainly no grand development roadmap.
+
+But along the way, we learned a lot. What started as simply filling out PDFs slowly became a structured process with reporting rules, standardized workflows, and more capabilities than I'd originally imagined.
+
+Eventually, the idea came up: **What if we could take everything we'd learned and build an automation system that ran on my Dell?**
+
+That question opened an entirely new chapter.
+
+We started developing Project Fred in Python, building on the processes and lessons we'd already established through months of working together in ChatGPT.
+
+Today, Project Fred has municipality-specific reporting capabilities, automated validation, PDF generation, hundreds of regression tests, and plans for customer database integration and a phone-to-computer interface.
+
+It's still a work in progress, and there's plenty left to build.
+
+But when I asked Fred that first question, I had absolutely no idea where it would lead.
+
+**I just wanted somebody else to fill out the damn paperwork.** 😂
+
+And here we are.
+
 This repository is the public source-code edition of Project Fred: Python software for parsing backflow inspection source data, validating supplied measurements, planning report batches, and producing PDF reports.
 
 ## Architecture and capabilities
